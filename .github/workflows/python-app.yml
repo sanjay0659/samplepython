@@ -1,0 +1,32 @@
+
+name: Python Hello World CI
+
+# Trigger workflow whenever code is pushed
+on:
+  push:
+    branches:
+      - main
+
+  # Also trigger when a pull request is created
+  pull_request:
+    branches:
+      - main
+
+jobs:
+  hello-world:
+    runs-on: ubuntu-latest
+
+    steps:
+      # Step 1: Download repository code
+      - name: Checkout code
+        uses: actions/checkout@v4
+
+      # Step 2: Install Python
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      # Step 3: Execute Python program
+      - name: Run Hello World
+        run: python hello.py
