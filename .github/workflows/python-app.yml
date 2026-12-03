@@ -5,12 +5,12 @@ name: Python Hello World CI
 on:
   push:
     branches:
-      - main
+      - master
 
   # Also trigger when a pull request is created
   pull_request:
     branches:
-      - main
+      - master
 
 jobs:
   hello-world:
