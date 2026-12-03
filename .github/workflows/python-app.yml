@@ -29,4 +29,4 @@ jobs:
 
       # Step 3: Execute Python program
       - name: Run Hello World
-        run: python hello.py
+        run: python app.py
